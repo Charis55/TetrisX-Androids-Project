@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.tetrisx">
+
+    <application
+        android:allowBackup="true"
+        android:label="TetrisX"
+        android:icon="@drawable/tetris_electronic_brick_game_flat_color_line_icon_vector_27716464"
+        android:roundIcon="@drawable/tetris_electronic_brick_game_flat_color_line_icon_vector_27716464"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TetrisX">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

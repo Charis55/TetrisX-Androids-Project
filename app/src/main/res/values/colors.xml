@@ -1,0 +1,10 @@
+<resources>
+    <color name="tetris_red">#FF1744</color>
+    <color name="tetris_orange">#FF9100</color>
+    <color name="tetris_yellow">#FFEA00</color>
+    <color name="tetris_green">#00E676</color>
+    <color name="tetris_teal">#1DE9B6</color>
+    <color name="tetris_blue">#2979FF</color>
+    <color name="tetris_purple">#D500F9</color>
+    <color name="tetris_bg">#0A0F1E</color>
+</resources>
